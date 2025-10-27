@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="tr">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Admin Paneli</title>
+    <link rel="stylesheet" href="css/admin.css">
+    <script src="https://www.gstatic.com/firebasejs/10.12.0/firebase-app-compat.js"></script>
+    <script src="https://www.gstatic.com/firebasejs/10.12.0/firebase-auth-compat.js"></script>
+    <script src="https://www.gstatic.com/firebasejs/10.12.0/firebase-firestore-compat.js"></script>
+    <script type="module" src="js/admin.js" defer></script>
+</head>
+
+<body>
+    <nav class="navbar">
+        <div class="nav-left">
+            <h1>Admin Panel</h1>
+        </div>
+        <div class="nav-right">
+            <img id="nav-profile-pic" src="assets/default-profile.png" alt="Profil" class="profile-pic">
+            <span id="nav-username">Admin</span>
+            <div class="dropdown">
+                <button id="dropdown-btn" class="dropdown-btn">☰</button>
+                <div id="dropdown-content" class="dropdown-content">
+                    <button id="nav-main-btn">Ana Sayfa</button>
+                    <button id="profile-btn">Profil</button>
+                    <button id="logout-btn">Çıkış</button>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <main class="admin-main">
+        <h2>Kullanıcı Yönetimi</h2>
+        <table id="users-table">
+            <thead>
+                <tr>
+                    <th>Kullanıcı Adı</th>
+                    <th>Email</th>
+                    <th>Rol</th>
+                    <th>Durum</th>
+                    <th>Son Aktif</th>
+                    <th>İşlemler</th>
+                </tr>
+            </thead>
+            <tbody></tbody>
+        </table>
+    </main>
+
+    <!-- Kullanıcı düzenleme modal -->
+    <div id="user-modal" class="modal">
+        <div class="modal-content">
+            <span id="modal-close">&times;</span>
+            <h3>Kullanıcı Bilgilerini Düzenle</h3>
+            <input type="text" id="modal-username" placeholder="Kullanıcı Adı">
+            <input type="text" id="modal-bio" placeholder="Bio">
+            <input type="url" id="modal-profile-url" placeholder="Profil Resmi URL">
+            <select id="modal-role">
+                <option value="user">User</option>
+                <option value="admin">Admin</option>
+            </select>
+            <button id="modal-save">Kaydet</button>
+        </div>
+    </div>
+</body>
+
+</html>

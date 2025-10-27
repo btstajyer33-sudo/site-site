@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="tr">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Ana Sayfa</title>
+    <link rel="stylesheet" href="css/mainPage.css">
+
+    <!-- Firebase -->
+    <script src="https://www.gstatic.com/firebasejs/10.12.0/firebase-app-compat.js"></script>
+    <script src="https://www.gstatic.com/firebasejs/10.12.0/firebase-auth-compat.js"></script>
+    <script src="https://www.gstatic.com/firebasejs/10.12.0/firebase-firestore-compat.js"></script>
+
+    <!-- JS -->
+    <script type="module" src="js/mainPage.js" defer></script>
+</head>
+
+<body>
+    <nav class="navbar">
+        <div class="nav-left">
+            <h1>WebProject</h1>
+        </div>
+        <div class="nav-right">
+            <img id="nav-profile-pic" src="assets/default-profile.png" alt="Profil" class="profile-pic">
+            <span id="nav-username">Kullanıcı</span>
+        
+            <!-- Dropdown kutusu -->
+            <div class="dropdown">
+                <button id="dropdown-btn" class="dropdown-btn">☰</button>
+                <div id="dropdown-content" class="dropdown-content">
+                    <button id="nav-main-btn">Ana Sayfa</button>
+                    <button id="profile-btn">Profil</button>
+                    <button id="logout-btn">Çıkış</button>
+                </div>
+            </div>
+        </div>
+
+    </nav>
+
+    <main>
+        <section class="welcome">
+            <h2>Hoş geldiniz, <span id="welcome-name"></span>!</h2>
+            <p>Bugün harika bir gün, değil mi?</p>
+        </section>
+    </main>
+</body>
+
+</html>

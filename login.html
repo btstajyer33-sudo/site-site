@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="tr">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Giriş / Kayıt</title>
+    <link rel="stylesheet" href="css/login.css">
+
+    <!-- Firebase kitaplıkları -->
+    <script src="https://www.gstatic.com/firebasejs/10.12.0/firebase-app-compat.js"></script>
+    <script src="https://www.gstatic.com/firebasejs/10.12.0/firebase-auth-compat.js"></script>
+    <script src="https://www.gstatic.com/firebasejs/10.12.0/firebase-firestore-compat.js"></script>
+
+    <!-- Sayfa scripti -->
+    <script type="module" src="js/login.js" defer></script>
+</head>
+
+<body>
+    <div class="container">
+        <h1>WebProject Giriş</h1>
+
+        <div class="form-container">
+            <!-- Giriş Formu -->
+            <form id="login-form">
+                <h2>Giriş Yap</h2>
+                <input type="email" id="email" placeholder="Email" required>
+                <input type="password" id="password" placeholder="Şifre" required>
+                <button type="submit">Giriş Yap</button>
+                <p id="error-msg" class="error"></p>
+            </form>
+
+            <hr>
+
+            <!-- Kayıt Formu -->
+            <form id="signup-form">
+                <h2>Kayıt Ol</h2>
+                <input type="email" id="signup-email" placeholder="Email" required>
+                <input type="password" id="signup-password" placeholder="Şifre" required>
+                <button type="submit">Kayıt Ol</button>
+                <p id="signup-error-msg" class="error"></p>
+            </form>
+        </div>
+    </div>
+</body>
+
+</html>

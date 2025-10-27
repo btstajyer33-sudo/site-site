@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="tr">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Profilim</title>
+    <link rel="stylesheet" href="css/profile.css">
+
+    <!-- Firebase -->
+    <script src="https://www.gstatic.com/firebasejs/10.12.0/firebase-app-compat.js"></script>
+    <script src="https://www.gstatic.com/firebasejs/10.12.0/firebase-auth-compat.js"></script>
+    <script src="https://www.gstatic.com/firebasejs/10.12.0/firebase-firestore-compat.js"></script>
+
+    <!-- JS -->
+    <script type="module" src="js/profile.js" defer></script>
+</head>
+
+<body>
+    <!-- NAVBAR -->
+    <nav class="navbar">
+        <div class="nav-left">
+            <h1>WebProject</h1>
+        </div>
+        <div class="nav-right">
+            <img id="nav-profile-pic" src="assets/default-profile.png" alt="Profil" class="profile-pic">
+            <span id="nav-username">Kullanıcı</span>
+        
+            <!-- Dropdown kutusu -->
+            <div class="dropdown">
+                <button id="dropdown-btn" class="dropdown-btn">☰</button>
+                <div id="dropdown-content" class="dropdown-content">
+                    <button id="nav-main-btn">Ana Sayfa</button>
+                    <button id="profile-btn">Profil</button>
+                    <button id="logout-btn">Çıkış</button>
+                </div>
+            </div>
+        </div>
+
+    </nav>
+
+    <div class="profile-container">
+        <h1>Profilim</h1>
+        <img id="profile-picture" src="assets/default-profile.png" alt="Profil Resmi" class="profile-pic">
+
+        <p>Kullanıcı Adı: <input type="text" id="username" placeholder="Kullanıcı Adı"></p>
+        <p>Email: <span id="email-display"></span></p>
+
+        <form id="profile-form">
+            <input type="text" id="bio" placeholder="Bio">
+            <input type="url" id="profile-url" placeholder="Profil Resmi URL">
+            <input type="password" id="new-password" placeholder="Yeni Şifre">
+            <button type="submit">Güncelle</button>
+        </form>
+        <p id="profile-msg" class="success"></p>
+    </div>
+</body>
+
+</html>
